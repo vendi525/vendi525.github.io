@@ -1,32 +1,23 @@
-# Pinterest pins shown on the corkboard in the "THINGS I MAKE" section.
+# My top performing Pinterest pins, shown on the corkboard.
 #
 # url   = link to the pin (https://www.pinterest.com/pin/123456789/)
 # image = the pin's picture. On Pinterest, right-click the pin image ->
 #         "Copy image address" (looks like https://i.pinimg.com/...).
 #         Or drop a file in assets/images/pins/ and write /assets/images/pins/name.jpg
-# title = optional caption under the picture
-# Leave image empty and a coloured paper note is shown instead.
+# title = caption under the picture
 
-- title: "pagan holidays in December"
-  url: "https://www.pinterest.com/pin/1091489659728948872/"
-  image: "https://i.pinimg.com/474x/d2/54/8f/d2548f5472fdae47e725c0fce916f19b.jpg"
+- title: "Slavic festivals: spring & summer"
+  url: "https://www.pinterest.com/pin/1091489659705813222/"
+  image: "https://i.pinimg.com/564x/3f/75/e9/3f75e9b0a2dba6c6b17b941aa38a913d.jpg"
 
-- title: ""
-  url: "https://www.pinterest.com/pin/1091489659728948996/"
-  image: "https://i.pinimg.com/474x/da/a2/a4/daa2a47d68261be0607b7b9920cd02ac.jpg"
+- title: "Slavic festivals: autumn & winter"
+  url: "https://www.pinterest.com/pin/1091489659705812791/"
+  image: "https://i.pinimg.com/564x/dc/ad/00/dcad0038c7b20932df4b66e6f9c11c1c.jpg"
 
-- title: "#pagan"
-  url: "https://www.pinterest.com/pin/1091489659728949030/"
-  image: "https://i.pinimg.com/474x/6e/07/04/6e0704c168f981eae63ab9c180ecd6d1.jpg"
+- title: "winter solstice collage"
+  url: "https://www.pinterest.com/pin/1091489659706100328/"
+  image: "https://i.pinimg.com/564x/40/cb/c7/40cbc7e8f03cedb5789f06acedde2e58.jpg"
 
-- title: ""
-  url: "https://www.pinterest.com/pin/1091489659728948933/"
-  image: "https://i.pinimg.com/474x/3f/16/1b/3f161b57975e4d25746cdb8376e0d0f2.jpg"
-
-- title: "pagan holidays in November"
-  url: "https://www.pinterest.com/pin/1091489659728798807/"
-  image: "https://i.pinimg.com/474x/c0/08/92/c00892b978a923c236bbf2ddbe8a3425.jpg"
-
-- title: ""
-  url: "https://www.pinterest.com/pin/1091489659728948930/"
-  image: "https://i.pinimg.com/474x/3e/87/80/3e878044cb86d85f9a6c6623ef758734.jpg"
+- title: "Slavic pagan myth: Prosinec"
+  url: "https://www.pinterest.com/pin/1091489659706054400/"
+  image: "https://i.pinimg.com/564x/3c/f6/d3/3cf6d3c1232b62cdaeb425f1736ffafc.jpg"

@@ -1,19 +1,9 @@
-# YouTube videos shown in the "THINGS I MAKE" section.
-# The FIRST video is the big featured one; the next three become little TV screens.
+# The YouTube video shown in the Slavic Pagan World part.
 #
 # id = the part after "watch?v=" in a YouTube link
 #      e.g. https://www.youtube.com/watch?v=dQw4w9WgXcQ  ->  id: dQw4w9WgXcQ
-# Leave id empty and a placeholder screen is shown instead.
-
-- id: "FbVZJaq5vII"
-  title: "coping with seasonal depression, a slow living winter evening vlog"
-  note: "sitting through the darkness, gently"
-
-- id: "0miNbSHy-DE"
-  title: "slow christmas rituals and handmade decor"
+# Add more entries below if you ever want to switch videos; only the first is shown.
 
 - id: "Z1moL3b4AUg"
-  title: "between darkness and light: Chernobog and Belobog"
-
-- id: "Mqx5K0wY0Gw"
-  title: "carving pumpkins and remembering my Slavic ancestors"
+  title: "November: slow living and the myth of Chernobog and Belobog"
+  note: "between darkness and light"

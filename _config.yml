@@ -8,8 +8,22 @@ youtube_url: "https://www.youtube.com/@theslavicfairy"
 pinterest_url: "https://www.pinterest.com/IZA_VENE/"
 goodreads_url: "https://www.goodreads.com/user/show/185844771-iza-vene"
 
-# --- Ticker under the header ---
-currently_reading: "a popular science book"
+# --- Ticker under the header (leave currently_reading empty to hide it) ---
+currently_reading: ""
+brand_url: "https://slavicpaganworld.com"
+
+# --- YouTube channel numbers (update now and then) ---
+yt_subscribers: "147"
+yt_videos: "44"
+yt_total_views: "27k+"
+yt_top_video_views: "18.7k"
+
+# --- Pinterest numbers (update now and then) ---
+pinterest_monthly_views: "21k"     # from the profile page
+# Top pins, last 30 days (Spring & Summer guide + Autumn & Winter guide):
+#   8k impressions, 534 pin clicks, 200 saves, 7 outbound clicks, 58 reactions
+pinterest_ctr: "6.7%"              # pin clicks / impressions
+pinterest_engagement_rate: "10%"   # (clicks + saves + outbound + reactions) / impressions
 
 exclude:
   - README.md

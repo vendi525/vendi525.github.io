@@ -22,34 +22,7 @@
     });
   });
 
-  // 2. Fortune card: click to see the next quote.
-  var fortune = document.querySelector(".fortune");
-  if (fortune) {
-    var quotes = [];
-    try { quotes = JSON.parse(fortune.dataset.quotes || "[]"); } catch (e) {}
-    var index = 0;
-    var textEl = fortune.querySelector(".fortune-text");
-    var byEl = fortune.querySelector(".fortune-by");
-
-    fortune.addEventListener("click", function () {
-      if (quotes.length < 2) return;
-      index = (index + 1) % quotes.length;
-      fortune.classList.add("is-changing");
-      setTimeout(function () {
-        var q = quotes[index];
-        textEl.textContent = "";
-        String(q.text).split("\n").forEach(function (line, i) {
-          if (i) textEl.appendChild(document.createElement("br"));
-          textEl.appendChild(document.createTextNode(i === 0 ? "'" + line : line));
-        });
-        textEl.lastChild.textContent += "'";
-        byEl.textContent = "-" + q.by;
-        fortune.classList.remove("is-changing");
-      }, 250);
-    });
-  }
-
-  // 3. YouTube: load the player only when someone presses play,
+  // 2. YouTube: load the player only when someone presses play,
   //    and let the small TVs play inside the big one.
   var player = document.getElementById("yt-player");
   var titleEl = document.getElementById("yt-title");
