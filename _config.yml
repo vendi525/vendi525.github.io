@@ -1,3 +1,18 @@
 title: Iza Vene
+description: "Ad-tech, digital marketing psychology, philosophy, and the things I make on YouTube and Pinterest."
 baseurl: ""
 url: ""
+
+# --- Social links (used in the header and the "THINGS I MAKE" section) ---
+youtube_url: "https://www.youtube.com/@theslavicfairy"
+pinterest_url: "https://www.pinterest.com/IZA_VENE/"
+goodreads_url: "https://www.goodreads.com/user/show/185844771-iza-vene"
+
+# --- Ticker under the header ---
+currently_reading: "a popular science book"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

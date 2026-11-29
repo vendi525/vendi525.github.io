@@ -1,0 +1,15 @@
+# Quotes for the "fortune" card in the About section.
+# The first one is shown when the page loads; clicking the card shows the next.
+# Use "\n" inside text for a line break.
+
+- text: "For those who have no introspection,\nThough they hear the teachings, ponder them, or meditate,\nLike water seeping from a leaking jar,\nTheir learning will not settle in their memories."
+  by: "Shantideva"
+
+- text: "The unexamined life is not worth living."
+  by: "Socrates"
+
+- text: "We suffer more often in imagination than in reality."
+  by: "Seneca"
+
+- text: "Know thyself."
+  by: "Temple of Apollo at Delphi"

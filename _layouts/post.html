@@ -1,0 +1,15 @@
+---
+layout: default
+---
+
+<article class="post">
+  <span class="blog-category">{{ page.categories.first | default: "musings" | upcase }}</span>
+  <h1 class="post-title">{{ page.title }}</h1>
+  <p class="post-meta label">{{ page.date | date: "%B %d, %Y" }}</p>
+
+  <div class="post-body">
+    {{ content }}
+  </div>
+
+  <a href="{{ '/' | relative_url }}#blog" class="back-link">← back to the blog</a>
+</article>

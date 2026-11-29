@@ -5,20 +5,34 @@ title: Home
 
 <!-- ABOUT SECTION -->
 <section id="about">
-  <h2 class="section-title">ABOUT ME</h2>
+  <h2 class="section-title wobble">ABOUT ME</h2>
   <div class="about-container">
-    
+
     <div class="about-text-column">
-      <div class="quote">'For those who have no introspection,<br>Though they hear the teachings, ponder them, or meditate,<br>Like water seeping from a leaking jar,<br>Their learning will not settle in their memories.'<br>-Shantideva</div>
+      {% assign first_quote = site.data.quotes.first %}
+      <button type="button" class="fortune" data-quotes='{{ site.data.quotes | jsonify | escape }}' aria-live="polite">
+        <span class="fortune-label">✦ a little wisdom ✦</span>
+        <span class="fortune-text">'{{ first_quote.text | escape | newline_to_br }}'</span>
+        <span class="fortune-by">-{{ first_quote.by }}</span>
+        <span class="fortune-hint">click for another →</span>
+      </button>
       <p>Like many others, I spend most of my days navigating the digital sphere. Currently, I am embarking on a journey of self-exploration, shaping my skillset and aspiring to bring value into the world that has shaped me.</p>
       <p>Professionally, I am mastering the technicalities of the advertising industry. I study ad-tech tools and digital marketing psychology. I thrive in interdisciplinary environments; I love to listen to successful product development stories and learn about the psychology behind digital marketing.</p>
-      <p>I enjoy listening to long lectures and reading popular science books. I get inspired by reading religious stories, thinking about human nature and observing the behaviour of my mind and others. You can find my favourite content on <a href="https://www.goodreads.com/user/show/185844771-iza-vene" target="_blank" class="about-link">Goodreads</a>.</p>
-      <p>As much as I love thinking, I also love trying out new technology and pushing the boundaries of my creativity, not only with visually appealing things, but with technical and “boring” ones as well. You are most welcome to browse my past projects in the blog section. :) </p>
+      <p>I enjoy listening to long lectures and reading popular science books. I get inspired by reading religious stories, thinking about human nature and observing the behaviour of my mind and others. You can find my favourite content on <a href="{{ site.goodreads_url }}" target="_blank" rel="noopener" class="about-link">Goodreads</a>.</p>
+      <p>As much as I love thinking, I also love trying out new technology and pushing the boundaries of my creativity, not only with visually appealing things, but with technical and “boring” ones as well. You are most welcome to see <a href="#make" class="about-link">the things I make</a> and browse my past projects in the blog section. :) </p>
     </div>
 
-    <!-- RIGHT COLUMN (Photo + Final Paragraph) -->
+    <!-- RIGHT COLUMN (Polaroid) -->
     <div class="about-photo-column">
-      <img src="{{ '/assets/images/portrait.jpg' | relative_url }}" alt="Iza Vene" class="about-photo">
+      <figure class="polaroid">
+        <span class="tape" aria-hidden="true"></span>
+        <img src="{{ '/assets/images/portrait.jpg' | relative_url }}" alt="Iza Vene" class="about-photo">
+        <figcaption class="scribble">me, mid-thought</figcaption>
+      </figure>
+      <p class="side-note" aria-hidden="true">
+        <svg class="doodle-arrow" viewBox="0 0 80 50" width="70" height="44"><path d="M75 8 C 50 2, 25 12, 12 38 M12 38 l-2 -12 M12 38 l11 -5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        hi! thanks for stopping by
+      </p>
     </div>
 
   </div>
@@ -26,9 +40,9 @@ title: Home
 
 <!-- WORK SECTION -->
 <section id="work">
-  <h2 class="section-title">WORK</h2>
-  <div class="work-container"> <!-- Flex wrapper for columns -->
-    
+  <h2 class="section-title wobble">WORK</h2>
+  <div class="work-container">
+
     <div class="section-text">
       <h3>Ad Operations Specialist | Teads</h3>
       <p>I manage troubleshoot and analyze open-web campaign performance. My work involves resolving complex tracking issues through GTM, manual JS pixels, and S2S integrations. To drive efficiency, I build custom automation tools, including a Python-based script for click-tracker configuration and specialized Gemini models for troubleshooting.</p>
@@ -39,21 +53,106 @@ title: Home
       <p>I have developed optimized content for various digital landscapes, focusing on increasing search visibility and creating engaging narratives that drive traffic. I have published over 120 weekly posts to promote services and managed large-scale visual content creation.</p>
     </div>
 
-    <div class="section-text">
-      <h3>Creative Projects & Web Systems</h3>
+    <div class="section-text has-sticker">
+      <h3>Creative Projects & Web Systems <span class="doodle-star" aria-hidden="true">✷</span></h3>
       <p>I build and manage digital platforms, handling everything from HTML/CSS design to tracking performance with GA4. On Pinterest, I scale pins to over 17k impressions and 1k clicks.</p>
+      <a href="#make" class="sticker" aria-label="17k Pinterest impressions, see my pins">
+        <strong>17k</strong>
+        <span>pin<br>impressions!</span>
+      </a>
     </div>
 
   </div>
 </section>
 
+<!-- THINGS I MAKE SECTION -->
+<section id="make">
+  <h2 class="section-title wobble">THINGS I MAKE</h2>
+
+  <!-- YouTube -->
+  <div class="make-block">
+    <div class="make-heading">
+      <h3>on YouTube</h3>
+      <p class="scribble">pull up a chair, press play ↓</p>
+    </div>
+
+    {% assign featured = site.data.videos.first %}
+    <div class="yt-featured">
+      <div class="tv tv-big">
+        <div class="tv-screen" id="yt-player">
+          {% if featured.id != "" %}
+            <button type="button" class="yt-lite" data-id="{{ featured.id }}" aria-label="Play {{ featured.title | escape }}"
+                    style="background-image:url('https://i.ytimg.com/vi/{{ featured.id }}/hqdefault.jpg')">
+              <span class="yt-play" aria-hidden="true"></span>
+            </button>
+          {% else %}
+            <div class="tv-static"><span>new video<br>coming soon</span></div>
+          {% endif %}
+        </div>
+        <span class="tv-knob" aria-hidden="true"></span>
+      </div>
+      <div class="yt-featured-info">
+        <p class="label">now showing</p>
+        <h4 id="yt-title">{{ featured.title }}</h4>
+        {% if featured.note %}<p class="scribble">{{ featured.note }}</p>{% endif %}
+        <a href="{{ site.youtube_url | default: '#make' }}" {% if site.youtube_url != "" %}target="_blank" rel="noopener"{% endif %} class="pill-button">visit my channel ▸</a>
+      </div>
+    </div>
+
+    <ul class="tv-row">
+      {% for video in site.data.videos offset:1 limit:3 %}
+        <li>
+          {% if video.id != "" %}
+            <a class="tv tv-small" href="https://www.youtube.com/watch?v={{ video.id }}" target="_blank" rel="noopener"
+               data-id="{{ video.id }}" data-title="{{ video.title | escape }}">
+              <span class="tv-screen"><img src="https://i.ytimg.com/vi/{{ video.id }}/mqdefault.jpg" alt="" loading="lazy"></span>
+              <span class="tv-caption">{{ video.title }}</span>
+            </a>
+          {% else %}
+            <div class="tv tv-small">
+              <span class="tv-screen"><span class="tv-static"></span></span>
+              <span class="tv-caption">{{ video.title }}</span>
+            </div>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  <!-- Pinterest -->
+  <div class="make-block">
+    <div class="make-heading">
+      <h3>on Pinterest</h3>
+      <p class="scribble">slow, soft, whimsical life close to nature</p>
+    </div>
+
+    <div class="corkboard">
+      {% for pin in site.data.pins %}
+        {% if pin.url != "" %}<a class="pin" href="{{ pin.url }}" target="_blank" rel="noopener">{% else %}<div class="pin">{% endif %}
+          <span class="pushpin" aria-hidden="true"></span>
+          {% if pin.image != "" %}
+            {% if pin.image contains "://" %}{% assign pin_src = pin.image %}{% else %}{% assign pin_src = pin.image | relative_url %}{% endif %}
+            <img src="{{ pin_src }}" alt="{{ pin.title | strip | default: 'a pin from my Pinterest' | escape }}" loading="lazy">
+            {% assign pin_caption = pin.title | strip %}
+            {% if pin_caption != "" %}<span class="pin-caption">{{ pin_caption }}</span>{% endif %}
+          {% else %}
+            <span class="pin-paper"><span>{{ pin.title }}</span></span>
+          {% endif %}
+        {% if pin.url != "" %}</a>{% else %}</div>{% endif %}
+      {% endfor %}
+    </div>
+
+    <a href="{{ site.pinterest_url | default: '#make' }}" {% if site.pinterest_url != "" %}target="_blank" rel="noopener"{% endif %} class="pill-button">follow my boards ▸</a>
+  </div>
+</section>
+
 <!-- BLOG SECTION -->
 <section id="blog">
-  <h2 class="section-title">BLOG</h2>
+  <h2 class="section-title wobble">BLOG</h2>
   <div class="blog-container">
     {% for post in site.posts %}
       <article class="blog-entry">
-        <span class="blog-category">{{ post.collection | upcase }}</span>
+        <span class="blog-category">{{ post.categories.first | default: "musings" | upcase }}</span>
         <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
         <p>{{ post.excerpt | strip_html | truncatewords: 25 }}</p>
         <small>{{ post.date | date: "%B %d, %Y" }}</small>

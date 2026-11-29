@@ -1,0 +1,32 @@
+# Pinterest pins shown on the corkboard in the "THINGS I MAKE" section.
+#
+# url   = link to the pin (https://www.pinterest.com/pin/123456789/)
+# image = the pin's picture. On Pinterest, right-click the pin image ->
+#         "Copy image address" (looks like https://i.pinimg.com/...).
+#         Or drop a file in assets/images/pins/ and write /assets/images/pins/name.jpg
+# title = optional caption under the picture
+# Leave image empty and a coloured paper note is shown instead.
+
+- title: "pagan holidays in December"
+  url: "https://www.pinterest.com/pin/1091489659728948872/"
+  image: "https://i.pinimg.com/474x/d2/54/8f/d2548f5472fdae47e725c0fce916f19b.jpg"
+
+- title: ""
+  url: "https://www.pinterest.com/pin/1091489659728948996/"
+  image: "https://i.pinimg.com/474x/da/a2/a4/daa2a47d68261be0607b7b9920cd02ac.jpg"
+
+- title: "#pagan"
+  url: "https://www.pinterest.com/pin/1091489659728949030/"
+  image: "https://i.pinimg.com/474x/6e/07/04/6e0704c168f981eae63ab9c180ecd6d1.jpg"
+
+- title: ""
+  url: "https://www.pinterest.com/pin/1091489659728948933/"
+  image: "https://i.pinimg.com/474x/3f/16/1b/3f161b57975e4d25746cdb8376e0d0f2.jpg"
+
+- title: "pagan holidays in November"
+  url: "https://www.pinterest.com/pin/1091489659728798807/"
+  image: "https://i.pinimg.com/474x/c0/08/92/c00892b978a923c236bbf2ddbe8a3425.jpg"
+
+- title: ""
+  url: "https://www.pinterest.com/pin/1091489659728948930/"
+  image: "https://i.pinimg.com/474x/3e/87/80/3e878044cb86d85f9a6c6623ef758734.jpg"
