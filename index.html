@@ -6,11 +6,12 @@ title: Home
 <!-- HERO -->
 <section class="wrap hero" id="top">
   <div class="hero-text">
-    <p class="hand hero-hi">hi, I'm Iza</p>
-    <h1>I make things, ship them, and learn from the people who use them.</h1>
-    <p class="hero-lead">Maker and product builder in Ljubljana. I sew, embroider, film my crafts and sell my own Slavic Pagan Calendar. I take small products from idea and design to launch, then improve them from customer feedback.</p>
+    <h1 class="visually-hidden">Iza Vene</h1>
+    <p class="hand hero-hi">hi, I'm Iza :)</p>
+    <p class="hero-big">At heart, I'm <strong>product-oriented</strong>. I like to own things end to end: from the first idea and the content, through building and launch, to the tracking, automation and optimisation that make them grow.</p>
+    <p class="hero-lead">Like many others, I spend most of my days in the digital sphere. I build with AI, deliver small products and create content that has a job to do. As much as I love thinking, I also love building, not only visually appealing things, but technical and “boring” ones as well.</p>
     <div class="btn-row">
-      <a class="btn btn-fill" href="#slavic">See what I make</a>
+      <a class="btn btn-fill" href="#slavic">See what I build</a>
       <a class="btn" href="mailto:{{ site.email }}">Get in touch</a>
     </div>
   </div>
@@ -25,26 +26,26 @@ title: Home
 <section class="wrap process" aria-label="How I work">
   <ol>
     <li>idea</li><li class="arrow" aria-hidden="true">→</li>
-    <li>design</li><li class="arrow" aria-hidden="true">→</li>
-    <li>make</li><li class="arrow" aria-hidden="true">→</li>
+    <li>content</li><li class="arrow" aria-hidden="true">→</li>
+    <li>product</li><li class="arrow" aria-hidden="true">→</li>
     <li>launch</li><li class="arrow" aria-hidden="true">→</li>
-    <li class="last">learn &amp; improve</li>
+    <li class="last">optimise</li>
   </ol>
 </section>
 
-<!-- 01 SLAVIC PAGAN WORLD -->
+<!-- 01 PRODUCT DELIVERY: SLAVIC PAGAN WORLD -->
 <section class="night" id="slavic">
   <div class="wrap">
-    <p class="eyebrow">01 · My main project · 2025 to now</p>
+    <p class="eyebrow">01 · Product delivery · 2025 to now</p>
     <h2 class="h2">Slavic Pagan World</h2>
     <div class="spw">
       <div class="spw-text">
-        <p>My own little universe of Slavic myths, holidays and slow living. I built it end to end: the product, the website, the content and the channels that bring people to it.</p>
+        <p>My own little universe of Slavic myths and holidays, and the place where it all comes together. I took it from an idea to a real product and handled every part myself.</p>
         <ul class="stars">
-          <li><strong>The product:</strong> the Slavic Pagan Calendar 2027, illustrated month by month with myths and stories. Sold on Etsy as a digital download and a print-on-demand wall calendar.</li>
-          <li><strong>The website:</strong> built with Claude Code, with a wiki of gods, holidays and rituals, a shop page and a newsletter.</li>
-          <li><strong>Getting found:</strong> Pinterest pins I design in Canva and slow living videos on YouTube.</li>
-          <li><strong>Measuring:</strong> traffic and downloads tracked in GA4.</li>
+          <li><strong>The product:</strong> the Slavic Pagan Calendar 2027, illustrated month by month with myths and stories. It's on Etsy as a digital download and a print-on-demand wall calendar.</li>
+          <li><strong>The website:</strong> I built it with Claude Code. It has a wiki of gods, holidays and rituals, a shop page and a newsletter.</li>
+          <li><strong>Getting found:</strong> pins I design in Canva and videos on YouTube, each one pointing back to the site.</li>
+          <li><strong>Measuring:</strong> I track traffic and downloads in GA4, so I can see what works and what doesn't.</li>
         </ul>
         <div class="btn-row">
           <a class="btn btn-fill" href="{{ site.brand_url }}" target="_blank" rel="noopener">Visit the website</a>
@@ -59,11 +60,41 @@ title: Home
   </div>
 </section>
 
-<!-- 02 CRAFTS: YOUTUBE + PINTEREST -->
-<section class="wrap crafts" id="crafts">
-  <p class="eyebrow">02 · Crafts, on camera</p>
-  <h2 class="h2">Sewing, embroidery and slow living</h2>
-  <p class="lead">I film what I make and share it where people look for inspiration. Every video and pin has a job: bringing people closer to something real.</p>
+<!-- 02 AI BUILDING & OPTIMISATION -->
+<section class="wrap projects" id="ai">
+  <p class="eyebrow">02 · AI building &amp; optimisation</p>
+  <h2 class="h2">Building with AI, and making things run smoother</h2>
+  <p class="lead">Behind every good product there is a lot of plumbing. I enjoy the “boring” part: prompts that behave, tracking that tells the truth and scripts that take repetitive work off people's plates.</p>
+  <div class="cards">
+    <article class="card card-accent card-wide">
+      <p class="eyebrow">Live beta · 2026</p>
+      <h3>Don't Fold</h3>
+      <p>An AI voice app where you practise negotiating your salary. I took it from a hackathon idea to a live beta: I designed the system prompt, the manager personas and the scoring, set up Cloudflare, MailerLite and GA4, and kept improving it from what early users told me.</p>
+      <a href="{{ site.dontfold_url }}" target="_blank" rel="noopener">Try it ▸</a>
+    </article>
+    <article class="card">
+      <p class="eyebrow">Automation</p>
+      <h3>From minutes to 30 seconds</h3>
+      <p>At Teads I wrote a Python script for a setup task that used to take several minutes. Now it takes about 30 seconds.</p>
+    </article>
+    <article class="card">
+      <p class="eyebrow">AI tooling</p>
+      <h3>Gemini for troubleshooting</h3>
+      <p>I set up specialised Gemini models that help diagnose campaign and tracking issues faster, so problems get solved instead of escalated.</p>
+    </article>
+    <article class="card">
+      <p class="eyebrow">n8n</p>
+      <h3>Pinterest keyword scraper</h3>
+      <p>An automation that collects Pinterest keyword data, so my SEO research starts from numbers instead of guesses.</p>
+    </article>
+  </div>
+</section>
+
+<!-- 03 CONTENT CREATION -->
+<section class="wrap crafts" id="content">
+  <p class="eyebrow">03 · Content creation</p>
+  <h2 class="h2">Content that has a job</h2>
+  <p class="lead">I don't make content for its own sake. Every video, pin and wiki article is there to bring people closer to something real, whether that's the website, the newsletter or the calendar they can buy.</p>
 
   {% assign featured = site.data.videos.first %}
   <div class="yt">
@@ -76,7 +107,7 @@ title: Home
     <div class="yt-info">
       <p class="eyebrow">YouTube · now showing</p>
       <h3 class="h3" id="yt-title">{{ featured.title }}</h3>
-      <p class="soft">I film, edit and colour grade in DaVinci Resolve, A/B test thumbnails and titles, and track what works in YT Studio and GA4.</p>
+      <p class="soft">Slow living, crafts and Slavic myths. I film, edit and colour grade in DaVinci Resolve, A/B test thumbnails and titles, and check what works in YT Studio and GA4.</p>
       <a class="btn" href="{{ site.youtube_url }}" target="_blank" rel="noopener">Visit my channel</a>
     </div>
   </div>
@@ -91,8 +122,8 @@ title: Home
   <div class="pin-head">
     <div>
       <p class="eyebrow">Pinterest · my top pins</p>
-      <h3 class="h3">Pins I design, and what I sew</h3>
-      <p class="soft">Photos of my sewing and embroidery, branding inspiration, and calendar pins I design in Canva and track in Pinterest Analytics.</p>
+      <h3 class="h3">Pins that bring people in</h3>
+      <p class="soft">I design my pins in Canva, then watch Pinterest Analytics to see which ones people actually click and save.</p>
     </div>
   </div>
 
@@ -114,35 +145,6 @@ title: Home
 
   <div class="btn-row">
     <a class="btn" href="{{ site.pinterest_url }}" target="_blank" rel="noopener">Follow my boards</a>
-  </div>
-</section>
-
-<!-- 03 SIDE PROJECTS -->
-<section class="wrap projects" id="projects">
-  <p class="eyebrow">03 · Side projects · 2026</p>
-  <h2 class="h2">AI and product experiments</h2>
-  <div class="cards">
-    <article class="card">
-      <p class="eyebrow">Live beta</p>
-      <h3>Don't Fold</h3>
-      <p>An AI voice app for practising salary negotiations. From a hackathon idea to a live beta, improved from early users' feedback.</p>
-      <a href="{{ site.dontfold_url }}" target="_blank" rel="noopener">Try it</a>
-    </article>
-    <article class="card card-accent">
-      <p class="eyebrow">1st place · May 2026</p>
-      <h3>Codeplain Hackathon</h3>
-      <p>Built a call agent through spec-driven development. I owned the interface and design specs and presented the product.</p>
-    </article>
-    <article class="card">
-      <p class="eyebrow">Feature proposals</p>
-      <h3>Astra AI</h3>
-      <p>Proposed three features for an AI tutoring app and prototyped them in Claude Design.</p>
-    </article>
-    <article class="card">
-      <p class="eyebrow">Automation</p>
-      <h3>Pinterest keyword scraper</h3>
-      <p>An n8n automation that collects Pinterest keyword data for SEO research.</p>
-    </article>
   </div>
 </section>
 
@@ -173,12 +175,12 @@ title: Home
         <li>
           <p class="when">Nov 2025 to now</p>
           <h3>Ad Operations Specialist, Teads</h3>
-          <p>I find the root cause of campaign issues for account managers across EMEA, analyse data in SQL and BigQuery, and automated a setup task with Python (from several minutes to about 30 seconds).</p>
+          <p>I dig into the root cause of campaign issues for account managers across EMEA, analyse data in SQL and BigQuery, and automate whatever I can.</p>
         </li>
         <li>
           <p class="when">2025 to now</p>
           <h3>Founder, Slavic Pagan World</h3>
-          <p>Calendar, website, newsletter, Etsy shop, YouTube and Pinterest, all built and run by me.</p>
+          <p>The calendar, the website, the newsletter, the Etsy shop, YouTube and Pinterest. I built and run all of it.</p>
         </li>
         <li>
           <p class="when">Oct 2020 to Oct 2025</p>
@@ -190,11 +192,11 @@ title: Home
     <aside class="toolbox">
       <h3 class="hand">toolbox</h3>
       <dl>
-        <div><dt>Making</dt><dd>Sewing, embroidery</dd></div>
-        <div><dt>Content</dt><dd>Canva, DaVinci Resolve, CapCut, YouTube, Pinterest</dd></div>
-        <div><dt>Product and design</dt><dd>Figma, Claude Design, prototyping, specs, user feedback</dd></div>
-        <div><dt>AI</dt><dd>Prompt design, Claude, Claude Code, Codex</dd></div>
-        <div><dt>Data and web</dt><dd>SQL, BigQuery, Excel, Python (basic), n8n, GA4, GTM, HTML, CSS, WordPress, Cloudflare, MailerLite</dd></div>
+        <div><dt>AI</dt><dd>Prompt design, Claude, Claude Code, Codex, Gemini</dd></div>
+        <div><dt>Product and delivery</dt><dd>Figma, Claude Design, prototyping, specs, user feedback</dd></div>
+        <div><dt>Data and automation</dt><dd>SQL, BigQuery, Python, n8n, GA4, GTM, Excel</dd></div>
+        <div><dt>Content</dt><dd>Canva, DaVinci Resolve, CapCut, YouTube, Pinterest, MailerLite</dd></div>
+        <div><dt>Web</dt><dd>HTML, CSS, WordPress, Cloudflare</dd></div>
       </dl>
       <a class="btn" href="{{ site.linkedin_url }}" target="_blank" rel="noopener">Full CV on LinkedIn</a>
     </aside>

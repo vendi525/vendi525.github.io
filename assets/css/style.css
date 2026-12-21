@@ -98,6 +98,9 @@ a:hover { color: var(--rust-dark); }
   font: 600 clamp(40px, 5.6vw, 72px)/1.02 var(--serif);
   letter-spacing: -.02em;
 }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.hero-big { margin: 0 0 22px; font: 400 clamp(24px, 2.6vw, 32px)/1.35 var(--serif); }
+.hero-big strong { font-weight: 600; color: var(--rust); }
 .hero-lead { margin: 0 0 32px; max-width: 560px; font-size: 19px; color: var(--ink-soft); }
 
 .polaroid {
@@ -157,7 +160,7 @@ a:hover { color: var(--rust-dark); }
 .browser-card img { display: block; width: 100%; height: auto; }
 
 /* --- crafts --- */
-.crafts { padding-top: 104px; padding-bottom: 40px; }
+.crafts { padding-top: 40px; padding-bottom: 96px; }
 .yt { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; margin-bottom: 40px; }
 .yt-player {
   flex: 3 1 460px; min-width: 0; position: relative; aspect-ratio: 16 / 9;
@@ -229,8 +232,8 @@ a:hover { color: var(--rust-dark); }
 
 /* --- side projects --- */
 .projects { padding-top: 96px; padding-bottom: 96px; }
-.projects .h2 { margin-bottom: 40px; }
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.projects .lead { margin-bottom: 40px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
 .card {
   padding: 26px; border: 1.5px solid var(--ink); border-radius: 16px; background: var(--card);
   box-shadow: 5px 5px 0 var(--ink);
@@ -242,6 +245,10 @@ a:hover { color: var(--rust-dark); }
 .card-accent { background: var(--terracotta); border-color: var(--rust-dark); color: #fff; }
 .card-accent .eyebrow { color: #FBE9D8; }
 .card-accent p { color: #fff; }
+.card-accent a { color: #fff; }
+.card-wide { grid-column: 1 / -1; }
+.card-wide p { max-width: 760px; font-size: 17px; }
+.card-wide h3 { font-size: 30px; }
 
 /* --- CV --- */
 .cv { background: var(--sand); padding: 96px 0; }
