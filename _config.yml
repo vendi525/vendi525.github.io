@@ -1,7 +1,9 @@
 title: Iza Vene
-description: "Ad-tech, digital marketing psychology, philosophy, and the things I make on YouTube and Pinterest."
+tagline: "Maker & product builder"
+description: "Iza Vene, maker and product builder in Ljubljana. I run Slavic Pagan World, make crafts on YouTube and Pinterest, and build small products end to end."
 baseurl: ""
-url: ""
+url: "https://izavene.com"
+email: "iza.vene4@gmail.com"
 
 # --- Social links (used in the header and the "THINGS I MAKE" section) ---
 youtube_url: "https://www.youtube.com/@theslavicfairy"
@@ -25,8 +27,13 @@ pinterest_monthly_views: "21k"     # from the profile page
 pinterest_ctr: "6.7%"              # pin clicks / impressions
 pinterest_engagement_rate: "10%"   # (clicks + saves + outbound + reactions) / impressions
 
+include:
+  - _headers
+
 exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
   - vendor
+  - .claude
+  - .bundle

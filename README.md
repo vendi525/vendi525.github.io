@@ -5,7 +5,7 @@ This repository contains the source code for my personal brand website. The desi
 
     Static Site Generator: Jekyll
 
-    Hosting: GitHub Pages (Automatic builds on push)
+    Hosting: Cloudflare Pages at https://izavene.com (builds automatically on every push to main)
 
     Styling: Custom CSS with an earthy, minimalist aesthetic
 
@@ -29,7 +29,7 @@ To add a new post to the bottom of the page:
     ---
     Your short description or philosophy excerpt goes here.
 
-    Commit and push to the main branch. GitHub Pages will rebuild the site automatically. 
+    Commit and push to the main branch. Cloudflare Pages will rebuild the site automatically. The "What I think" section only appears once there is at least one post. 
 
 Editing the "About Me" Section
 

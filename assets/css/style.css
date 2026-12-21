@@ -163,6 +163,45 @@ section { margin-bottom: 150px; }
   100% { transform: translateY(0) rotate(0); }
 }
 
+/* --- SKIP LINK (keyboard users) --- */
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  z-index: 2000;
+  padding: 8px 16px;
+  background: var(--ink);
+  color: var(--paper-light);
+  font-family: var(--display);
+  border-radius: 999px;
+  text-decoration: none;
+}
+.skip-link:focus { top: 12px; }
+:focus-visible { outline: 2px dashed var(--accent-deep); outline-offset: 3px; }
+
+/* --- INTRO --- */
+.intro {
+  max-width: 900px;
+  margin: 10px 0 110px;
+}
+.intro-hi { font-size: clamp(28px, 3vw, 38px); margin-bottom: 10px; transform: rotate(-2deg); display: inline-block; }
+.intro-line {
+  font-family: var(--display);
+  font-size: clamp(24px, 3.2vw, 40px);
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -.01em;
+  margin: 0;
+}
+.intro-line .highlight { font-weight: 600; }
+.intro-actions { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.pill-accent { background: var(--accent); border-color: var(--accent-deep); color: #fff; }
+.pill-accent:hover { background: var(--accent-deep); }
+
+/* --- 404 --- */
+.not-found { text-align: center; padding: 60px 0; margin-bottom: 60px; }
+.not-found .section-title { font-size: clamp(90px, 20vw, 240px); }
+
 /* --- ABOUT --- */
 .about-container {
   display: flex;
@@ -980,6 +1019,11 @@ a.tv-small:hover { transform: translateY(-8px) rotate(2deg); }
   margin: 0 auto;
 }
 .site-footer p { margin: 4px 0; }
+.footer-cta { font-family: var(--display); font-size: 20px; font-weight: 500; margin-bottom: 10px !important; }
+.footer-cta a { color: var(--accent-deep); }
+.footer-links { font-size: 14px; margin-bottom: 14px !important; }
+.footer-links a { text-decoration: none; border-bottom: 1px solid currentColor; }
+.footer-links a:hover { color: var(--accent-deep); }
 .footer-note {
   font-family: var(--hand);
   font-size: 24px;
@@ -1022,8 +1066,9 @@ a.tv-small:hover { transform: translateY(-8px) rotate(2deg); }
     flex-wrap: wrap;
     gap: 4px 0;
   }
-  .main-nav li { margin: 0 9px; }
-  .main-nav a { font-size: 14px; }
+  .main-nav li { margin: 0 7px; }
+  .main-nav a { font-size: 13px; letter-spacing: .5px; }
+  .intro { margin-bottom: 80px; }
 
   .about-container,
   .work-container {

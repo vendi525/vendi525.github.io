@@ -3,30 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.title }} | {{ site.title }}</title>
+    {% if page.url == "/" %}{% assign page_title = site.title | append: " | " | append: site.tagline %}{% else %}{% assign page_title = page.title | append: " | " | append: site.title %}{% endif %}
+    <title>{{ page_title }}</title>
     {% assign page_description = page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 %}
     <meta name="description" content="{{ page_description }}">
+    <meta name="author" content="{{ site.title }}">
+    <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+    <meta name="theme-color" content="#e5e0d8">
 
     <!-- Link previews (Pinterest, LinkedIn, messaging apps) -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="{{ page.title }} | {{ site.title }}">
+    <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+    <meta property="og:site_name" content="{{ site.title }}">
+    <meta property="og:title" content="{{ page_title }}">
     <meta property="og:description" content="{{ page_description }}">
-    <meta property="og:image" content="{{ '/assets/images/portrait.jpg' | absolute_url }}">
-    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+    <meta property="og:image" content="{{ '/assets/images/og-image.jpg' | absolute_url }}">
+    <meta property="og:image:alt" content="Portrait of Iza Vene">
+    <meta name="twitter:card" content="summary">
 
-    <link rel="icon" href="{{ '/assets/images/logo.png' | relative_url }}">
+    {% if page.url == "/" %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Iza Vene",
+      "url": "{{ site.url }}",
+      "image": "{{ '/assets/images/portrait.jpg' | absolute_url }}",
+      "jobTitle": "{{ site.tagline }}",
+      "address": { "@type": "PostalAddress", "addressLocality": "Ljubljana", "addressCountry": "SI" },
+      "sameAs": [
+        "{{ site.brand_url }}",
+        "{{ site.youtube_url }}",
+        "{{ site.pinterest_url }}",
+        "https://izaofficial.etsy.com",
+        "https://www.linkedin.com/in/iza-vene-7858b221a/"
+      ]
+    }
+    </script>
+    {% endif %}
+
+    <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
+    <link rel="preload" as="image" href="{{ '/assets/images/logo.png' | relative_url }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Caveat:wght@400..700&family=Geist+Mono:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=Caveat:wght@400..600&family=Geist+Mono:wght@300..400&family=Inter:wght@200..500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body class="{{ page.layout }}-page">
+    <a class="skip-link" href="#main">skip to content</a>
 
     <header class="main-header">
         <div class="header-container">
             <div class="logo-box">
-                <a href="{{ '/' | relative_url }}">
-                    <img src="{{ '/assets/images/logo.png' | relative_url }}" alt="iza vene" class="site-logo">
+                <a href="{{ '/' | relative_url }}" aria-label="Iza Vene, home">
+                    <img src="{{ '/assets/images/logo.png' | relative_url }}" alt="Iza Vene, home" class="site-logo" width="175" height="40">
                 </a>
             </div>
 
@@ -34,13 +65,13 @@
                 <ul>
                     <li><a href="{{ '/' | relative_url }}#about">about me</a></li>
                     <li><a href="{{ '/' | relative_url }}#what-i-do">what I do</a></li>
-                    <li><a href="{{ '/' | relative_url }}#what-i-think">what I think</a></li>
+                    {% if site.posts.size > 0 %}<li><a href="{{ '/' | relative_url }}#what-i-think">what I think</a></li>{% endif %}
                     <li><a href="{{ '/' | relative_url }}#cv">cv</a></li>
                 </ul>
             </nav>
 
             <div class="header-contact">
-                <a href="mailto:iza.vene4@gmail.com" class="header-email">iza.vene4@gmail.com</a>
+                <a href="mailto:{{ site.email }}" class="header-email">{{ site.email }}</a>
                 <a href="{{ site.youtube_url | default: '#what-i-do' }}" {% if site.youtube_url != "" %}target="_blank" rel="noopener"{% endif %} class="social-icon" aria-label="YouTube">
                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
                         <rect x="1" y="4" width="22" height="16" rx="5" fill="currentColor"/>
@@ -62,11 +93,19 @@
         </div>
     </header>
 
-    <main class="content-wrapper">
+    <main class="content-wrapper" id="main">
         {{ content }}
     </main>
 
     <footer class="site-footer">
+        <p class="footer-cta">say hi: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+        <p class="footer-links">
+            <a href="{{ site.brand_url }}" target="_blank" rel="noopener">Slavic Pagan World</a> ·
+            <a href="https://izaofficial.etsy.com" target="_blank" rel="noopener">Etsy</a> ·
+            <a href="{{ site.youtube_url }}" target="_blank" rel="noopener">YouTube</a> ·
+            <a href="{{ site.pinterest_url }}" target="_blank" rel="noopener">Pinterest</a> ·
+            <a href="https://www.linkedin.com/in/iza-vene-7858b221a/" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
         <p class="footer-note">made with curiosity &amp; a little too much tea ☕</p>
         <p>&copy; {{ "now" | date: "%Y" }} iza vene</p>
     </footer>

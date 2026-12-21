@@ -3,6 +3,16 @@ layout: default
 title: Home
 ---
 
+<!-- INTRO -->
+<section id="intro" class="intro">
+  <p class="scribble intro-hi">hi, I'm Iza 👋</p>
+  <p class="intro-line">I'm a <strong class="highlight">maker and product builder</strong> in Ljubljana. I sew, embroider, film my crafts and design my own Slavic Pagan Calendar. I take small products from idea and design to launch, then improve them from what customers tell me.</p>
+  <div class="intro-actions">
+    <a href="#what-i-do" class="pill-button pill-accent">see what I make ▸</a>
+    <a href="mailto:{{ site.email }}" class="pill-button">get in touch</a>
+  </div>
+</section>
+
 <!-- ABOUT SECTION -->
 <section id="about">
   <h2 class="section-title wobble">ABOUT ME</h2>
@@ -17,14 +27,14 @@ title: Home
       <p>Like many others, I spend most of my days navigating the digital sphere. Currently, I am embarking on a journey of self-exploration, shaping my skillset and aspiring to bring value into the world that has shaped me.</p>
       <p>At heart, I am <strong class="highlight">product-oriented</strong>, and that includes how I create content. I like to own things end to end: from the first idea and the content, through brand building and launch, to the tracking, automation and optimisation that make them grow. Professionally, I am mastering the technicalities of the advertising industry. I study ad-tech tools and digital marketing psychology, I thrive in interdisciplinary environments, and I love to listen to successful product development stories.</p>
       <p>I enjoy listening to long lectures and reading popular science books. I get inspired by reading religious stories, thinking about human nature and observing the behaviour of my mind and others. You can find my favourite content on <a href="{{ site.goodreads_url }}" target="_blank" rel="noopener" class="about-link">Goodreads</a>.</p>
-      <p>As much as I love thinking, I also love building, not only visually appealing things, but technical and “boring” ones as well. My own brand, <a href="{{ site.brand_url }}" target="_blank" rel="noopener" class="about-link">Slavic Pagan World</a>, is where it all comes together. You are most welcome to see <a href="#what-i-do" class="about-link">what I do</a> and read <a href="#what-i-think" class="about-link">what I think</a>. :)</p>
+      <p>As much as I love thinking, I also love building, not only visually appealing things, but technical and “boring” ones as well. My own brand, <a href="{{ site.brand_url }}" target="_blank" rel="noopener" class="about-link">Slavic Pagan World</a>, is where it all comes together. You are most welcome to see <a href="#what-i-do" class="about-link">what I do</a>{% if site.posts.size > 0 %} and read <a href="#what-i-think" class="about-link">what I think</a>{% endif %}. :)</p>
     </div>
 
     <!-- RIGHT COLUMN (Polaroid) -->
     <div class="about-photo-column">
       <figure class="polaroid">
         <span class="tape" aria-hidden="true"></span>
-        <img src="{{ '/assets/images/portrait.jpg' | relative_url }}" alt="Iza Vene" class="about-photo">
+        <img src="{{ '/assets/images/portrait.jpg' | relative_url }}" alt="Portrait of Iza Vene" class="about-photo" width="900" height="895" fetchpriority="high">
         <figcaption class="scribble">me, mid-thought</figcaption>
       </figure>
       <p class="side-note" aria-hidden="true">
@@ -184,7 +194,7 @@ title: Home
             <span class="pushpin" aria-hidden="true"></span>
             {% if pin.image != "" %}
               {% if pin.image contains "://" %}{% assign pin_src = pin.image %}{% else %}{% assign pin_src = pin.image | relative_url %}{% endif %}
-              <img src="{{ pin_src }}" alt="{{ pin.title | strip | default: 'a pin from my Pinterest' | escape }}" loading="lazy">
+              <img src="{{ pin_src }}" width="426" height="640" alt="{{ pin.title | strip | default: 'a pin from my Pinterest' | escape }}" loading="lazy">
               {% assign pin_caption = pin.title | strip %}
               {% if pin_caption != "" %}<span class="pin-caption">{{ pin_caption }}</span>{% endif %}
             {% else %}
@@ -199,7 +209,8 @@ title: Home
   </div>
 </section>
 
-<!-- WHAT I THINK (BLOG) SECTION -->
+<!-- WHAT I THINK (BLOG) SECTION: shows up once there is a post in _posts/ -->
+{% if site.posts.size > 0 %}
 <section id="what-i-think">
   <h2 class="section-title wobble">WHAT I THINK</h2>
   <div class="blog-container">
@@ -210,16 +221,10 @@ title: Home
         <p>{{ post.excerpt | strip_html | truncatewords: 25 }}</p>
         <small>{{ post.date | date: "%B %d, %Y" }}</small>
       </article>
-    {% else %}
-      <article class="blog-entry">
-        <span class="blog-category">ETHICS</span>
-        <h3><a href="#">The Ethics of the Algorithm</a></h3>
-        <p>A placeholder exploration into how we balance user privacy with the necessity of data in a modern advertising ecosystem. Coming soon.</p>
-        <small>May 07, 2026</small>
-      </article>
     {% endfor %}
   </div>
 </section>
+{% endif %}
 
 <!-- CV SECTION -->
 <section id="cv">
