@@ -9,7 +9,7 @@
     <meta name="description" content="{{ page_description }}">
     <meta name="author" content="{{ site.title }}">
     <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
-    <meta name="theme-color" content="#e5e0d8">
+    <meta name="theme-color" content="#FBF7F1">
 
     <!-- Link previews (Pinterest, LinkedIn, messaging apps) -->
     <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
@@ -35,8 +35,8 @@
         "{{ site.brand_url }}",
         "{{ site.youtube_url }}",
         "{{ site.pinterest_url }}",
-        "https://izaofficial.etsy.com",
-        "https://www.linkedin.com/in/iza-vene-7858b221a/"
+        "{{ site.etsy_url }}",
+        "{{ site.linkedin_url }}"
       ]
     }
     </script>
@@ -47,67 +47,46 @@
     <link rel="preload" as="image" href="{{ '/assets/images/logo.png' | relative_url }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=Caveat:wght@400..600&family=Geist+Mono:wght@300..400&family=Inter:wght@200..500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@300..600&family=Caveat:wght@500..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body class="{{ page.layout }}-page">
     <a class="skip-link" href="#main">skip to content</a>
 
-    <header class="main-header">
-        <div class="header-container">
-            <div class="logo-box">
-                <a href="{{ '/' | relative_url }}" aria-label="Iza Vene, home">
-                    <img src="{{ '/assets/images/logo.png' | relative_url }}" alt="Iza Vene, home" class="site-logo" width="175" height="40">
-                </a>
-            </div>
-
-            <nav class="main-nav">
-                <ul>
-                    <li><a href="{{ '/' | relative_url }}#about">about me</a></li>
-                    <li><a href="{{ '/' | relative_url }}#what-i-do">what I do</a></li>
-                    {% if site.posts.size > 0 %}<li><a href="{{ '/' | relative_url }}#what-i-think">what I think</a></li>{% endif %}
-                    <li><a href="{{ '/' | relative_url }}#cv">cv</a></li>
-                </ul>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a href="{{ '/' | relative_url }}" aria-label="Iza Vene, home">
+                <img src="{{ '/assets/images/logo.png' | relative_url }}" alt="iza vene" class="site-logo" width="167" height="38">
+            </a>
+            <nav class="main-nav" aria-label="Main">
+                <a href="{{ '/' | relative_url }}#slavic">Slavic Pagan World</a>
+                <a href="{{ '/' | relative_url }}#crafts">Crafts</a>
+                <a href="{{ '/' | relative_url }}#projects">Projects</a>
+                {% if site.posts.size > 0 %}<a href="{{ '/' | relative_url }}#what-i-think">What I think</a>{% endif %}
+                <a href="{{ '/' | relative_url }}#cv">CV</a>
             </nav>
-
-            <div class="header-contact">
-                <a href="mailto:{{ site.email }}" class="header-email">{{ site.email }}</a>
-                <a href="{{ site.youtube_url | default: '#what-i-do' }}" {% if site.youtube_url != "" %}target="_blank" rel="noopener"{% endif %} class="social-icon" aria-label="YouTube">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-                        <rect x="1" y="4" width="22" height="16" rx="5" fill="currentColor"/>
-                        <path d="M10 8.5v7l6-3.5z" fill="#e5e0d8"/>
-                    </svg>
-                </a>
-                <a href="{{ site.pinterest_url | default: '#what-i-do' }}" {% if site.pinterest_url != "" %}target="_blank" rel="noopener"{% endif %} class="social-icon" aria-label="Pinterest">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-                        <circle cx="12" cy="12" r="11" fill="currentColor"/>
-                        <path d="M10.2 18.5l1.4-6.2m0 0c-.6-1.8.3-3.6 1.8-3.6 1.4 0 1.9 1.3 1.6 2.6-.3 1.4-1.2 2.6-2.4 2.6-.6 0-1-.4-1-.9" fill="none" stroke="#e5e0d8" stroke-width="1.8" stroke-linecap="round"/>
-                    </svg>
-                </a>
-                <a href="https://www.linkedin.com/in/iza-vene-7858b221a/" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
-                   <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                       <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                   </svg>
-                </a>
-            </div>
+            <a class="btn btn-fill header-cta" href="mailto:{{ site.email }}">Say hi</a>
         </div>
     </header>
 
-    <main class="content-wrapper" id="main">
+    <main id="main">
         {{ content }}
     </main>
 
-    <footer class="site-footer">
-        <p class="footer-cta">say hi: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-        <p class="footer-links">
-            <a href="{{ site.brand_url }}" target="_blank" rel="noopener">Slavic Pagan World</a> ·
-            <a href="https://izaofficial.etsy.com" target="_blank" rel="noopener">Etsy</a> ·
-            <a href="{{ site.youtube_url }}" target="_blank" rel="noopener">YouTube</a> ·
-            <a href="{{ site.pinterest_url }}" target="_blank" rel="noopener">Pinterest</a> ·
-            <a href="https://www.linkedin.com/in/iza-vene-7858b221a/" target="_blank" rel="noopener">LinkedIn</a>
-        </p>
-        <p class="footer-note">made with curiosity &amp; a little too much tea ☕</p>
-        <p>&copy; {{ "now" | date: "%Y" }} iza vene</p>
+    <footer class="site-footer" id="contact">
+        <div class="wrap">
+            <p class="hand">say hi</p>
+            <h2 class="h2">Let's make something.</h2>
+            <a class="footer-email" href="mailto:{{ site.email }}">{{ site.email }}</a>
+            <nav class="footer-links" aria-label="Elsewhere">
+                <a href="{{ site.brand_url }}" target="_blank" rel="noopener">Slavic Pagan World</a>
+                <a href="{{ site.etsy_url }}" target="_blank" rel="noopener">Etsy</a>
+                <a href="{{ site.youtube_url }}" target="_blank" rel="noopener">YouTube</a>
+                <a href="{{ site.pinterest_url }}" target="_blank" rel="noopener">Pinterest</a>
+                <a href="{{ site.linkedin_url }}" target="_blank" rel="noopener">LinkedIn</a>
+            </nav>
+            <p class="footer-small">&copy; {{ "now" | date: "%Y" }} Iza Vene · made with curiosity and a little too much tea</p>
+        </div>
     </footer>
 
     <script src="{{ '/assets/js/whimsy.js' | relative_url }}" defer></script>
