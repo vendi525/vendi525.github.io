@@ -1,6 +1,6 @@
 title: Iza Vene
-tagline: "Maker & product builder"
-description: "Iza Vene, maker and product builder in Ljubljana. I run Slavic Pagan World, make crafts on YouTube and Pinterest, and build small products end to end."
+tagline: "AI, product and content"
+description: "Iza Vene, product-oriented builder in Ljubljana. I build with AI, deliver small products end to end and create content that has a job to do."
 baseurl: ""
 url: "https://izavene.com"
 email: "iza.vene4@gmail.com"
@@ -8,6 +8,9 @@ email: "iza.vene4@gmail.com"
 # --- Social links (used in the header and the "THINGS I MAKE" section) ---
 youtube_url: "https://www.youtube.com/@theslavicfairy"
 pinterest_url: "https://www.pinterest.com/IZA_VENE/"
+etsy_url: "https://izaofficial.etsy.com"
+linkedin_url: "https://www.linkedin.com/in/iza-vene-7858b221a/"
+dontfold_url: "https://dontfold-web.pages.dev"
 goodreads_url: "https://www.goodreads.com/user/show/185844771-iza-vene"
 
 # --- Ticker under the header (leave currently_reading empty to hide it) ---

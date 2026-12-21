@@ -3,220 +3,159 @@ layout: default
 title: Home
 ---
 
-<!-- INTRO -->
-<section id="intro" class="intro">
-  <p class="scribble intro-hi">hi, I'm Iza 👋</p>
-  <p class="intro-line">I'm a <strong class="highlight">maker and product builder</strong> in Ljubljana. I sew, embroider, film my crafts and design my own Slavic Pagan Calendar. I take small products from idea and design to launch, then improve them from what customers tell me.</p>
-  <div class="intro-actions">
-    <a href="#what-i-do" class="pill-button pill-accent">see what I make ▸</a>
-    <a href="mailto:{{ site.email }}" class="pill-button">get in touch</a>
+<!-- HERO -->
+<section class="wrap hero" id="top">
+  <div class="hero-text">
+    <h1 class="visually-hidden">Iza Vene</h1>
+    <p class="hand hero-hi">hi, I'm Iza :)</p>
+    <p class="hero-big">At heart, I'm <strong>product-oriented</strong>. I like to own things end to end: from the first idea and the content, through building and launch, to the tracking, automation and optimisation that make them grow.</p>
+    <p class="hero-lead">Like many others, I spend most of my days in the digital sphere. I build with AI, deliver small products and create content that has a job to do. As much as I love thinking, I also love building, not only visually appealing things, but technical and “boring” ones as well.</p>
+    <div class="btn-row">
+      <a class="btn btn-fill" href="#slavic">See what I build</a>
+      <a class="btn" href="mailto:{{ site.email }}">Get in touch</a>
+    </div>
   </div>
+  <figure class="polaroid">
+    <span class="tape" aria-hidden="true"></span>
+    <img src="{{ '/assets/images/portrait.jpg' | relative_url }}" alt="Portrait of Iza Vene" width="900" height="895" fetchpriority="high">
+    <figcaption>me, mid-thought</figcaption>
+  </figure>
 </section>
 
-<!-- ABOUT SECTION -->
-<section id="about">
-  <h2 class="section-title wobble">ABOUT ME</h2>
-  <div class="about-container">
-
-    <div class="about-text-column">
-      <blockquote class="quote-card">
-        <span class="quote-label">✦ a little wisdom ✦</span>
-        <span class="quote-text">'For those who have no introspection,<br>Though they hear the teachings, ponder them, or meditate,<br>Like water seeping from a leaking jar,<br>Their learning will not settle in their memories.'</span>
-        <span class="quote-by">-Shantideva</span>
-      </blockquote>
-      <p>Like many others, I spend most of my days navigating the digital sphere. Currently, I am embarking on a journey of self-exploration, shaping my skillset and aspiring to bring value into the world that has shaped me.</p>
-      <p>At heart, I am <strong class="highlight">product-oriented</strong>, and that includes how I create content. I like to own things end to end: from the first idea and the content, through brand building and launch, to the tracking, automation and optimisation that make them grow. Professionally, I am mastering the technicalities of the advertising industry. I study ad-tech tools and digital marketing psychology, I thrive in interdisciplinary environments, and I love to listen to successful product development stories.</p>
-      <p>I enjoy listening to long lectures and reading popular science books. I get inspired by reading religious stories, thinking about human nature and observing the behaviour of my mind and others. You can find my favourite content on <a href="{{ site.goodreads_url }}" target="_blank" rel="noopener" class="about-link">Goodreads</a>.</p>
-      <p>As much as I love thinking, I also love building, not only visually appealing things, but technical and “boring” ones as well. My own brand, <a href="{{ site.brand_url }}" target="_blank" rel="noopener" class="about-link">Slavic Pagan World</a>, is where it all comes together. You are most welcome to see <a href="#what-i-do" class="about-link">what I do</a>{% if site.posts.size > 0 %} and read <a href="#what-i-think" class="about-link">what I think</a>{% endif %}. :)</p>
-    </div>
-
-    <!-- RIGHT COLUMN (Polaroid) -->
-    <div class="about-photo-column">
-      <figure class="polaroid">
-        <span class="tape" aria-hidden="true"></span>
-        <img src="{{ '/assets/images/portrait.jpg' | relative_url }}" alt="Portrait of Iza Vene" class="about-photo" width="900" height="895" fetchpriority="high">
-        <figcaption class="scribble">me, mid-thought</figcaption>
-      </figure>
-      <p class="side-note" aria-hidden="true">
-        <svg class="doodle-arrow" viewBox="0 0 80 50" width="70" height="44"><path d="M75 8 C 50 2, 25 12, 12 38 M12 38 l-2 -12 M12 38 l11 -5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-        hi! thanks for stopping by
-      </p>
-    </div>
-
-  </div>
-</section>
-
-<!-- WHAT I DO SECTION -->
-<section id="what-i-do">
-  <h2 class="section-title wobble">WHAT I DO</h2>
-
-  <ol class="pipeline" aria-label="How I work, end to end">
-    <li>idea</li>
-    <li>content</li>
-    <li>brand</li>
-    <li>product</li>
-    <li>growth</li>
+<!-- HOW I WORK -->
+<section class="wrap process" aria-label="How I work">
+  <ol>
+    <li>idea</li><li class="arrow" aria-hidden="true">→</li>
+    <li>content</li><li class="arrow" aria-hidden="true">→</li>
+    <li>product</li><li class="arrow" aria-hidden="true">→</li>
+    <li>launch</li><li class="arrow" aria-hidden="true">→</li>
+    <li class="last">optimise</li>
   </ol>
-  <p class="pipeline-note scribble">I like to take things the whole way. Here's how that looks in practice ↓</p>
+</section>
 
-  <!-- PART 1: BRAND -->
-  <div class="part" id="brand">
-    <header class="part-heading">
-      <span class="part-num">01</span>
-      <div>
-        <h3>Content &amp; brand building</h3>
-        <p class="part-sub">Slavic Pagan World</p>
-      </div>
-    </header>
-
-    <div class="brand-intro">
-      <div class="brand-text">
-        <h3>Product-oriented content creation</h3>
-        <p>I don't make content for its own sake. Every video, pin and wiki article has a job: to bring people closer to something real, whether that's the website, the newsletter or the calendar they can buy. Slavic Pagan World is my own little universe of Slavic myths, holidays and slow living, and I took it from an idea to a real product, handling every part myself: the content, the visual identity, the website, the YouTube channel, Pinterest, the newsletter and the shop.</p>
-        <ul class="brand-checklist">
-          <li><strong>Product:</strong> the Slavic Pagan Calendar 2027, with myths and stories</li>
-          <li><strong>Content:</strong> slow living videos, a wiki of Slavic holidays, gods and rituals</li>
-          <li><strong>Channels:</strong> website, YouTube, Pinterest, a weekly newsletter, Etsy</li>
+<!-- 01 PRODUCT DELIVERY: SLAVIC PAGAN WORLD -->
+<section class="night" id="slavic">
+  <div class="wrap">
+    <p class="eyebrow">01 · Product delivery · 2025 to now</p>
+    <h2 class="h2">Slavic Pagan World</h2>
+    <div class="spw">
+      <div class="spw-text">
+        <p>My own little universe of Slavic myths and holidays, and the place where it all comes together. I took it from an idea to a real product and handled every part myself.</p>
+        <ul class="stars">
+          <li><strong>The product:</strong> the Slavic Pagan Calendar 2027, illustrated month by month with myths and stories. It's on Etsy as a digital download and a print-on-demand wall calendar.</li>
+          <li><strong>The website:</strong> I built it with Claude Code. It has a wiki of gods, holidays and rituals, a shop page and a newsletter.</li>
+          <li><strong>Getting found:</strong> pins I design in Canva and videos on YouTube, each one pointing back to the site.</li>
+          <li><strong>Measuring:</strong> I track traffic and downloads in GA4, so I can see what works and what doesn't.</li>
         </ul>
+        <div class="btn-row">
+          <a class="btn btn-fill" href="{{ site.brand_url }}" target="_blank" rel="noopener">Visit the website</a>
+          <a class="btn btn-ghost" href="{{ site.etsy_url }}" target="_blank" rel="noopener">The calendar on Etsy</a>
+        </div>
       </div>
-
       <a class="browser-card" href="{{ site.brand_url }}" target="_blank" rel="noopener">
         <span class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>slavicpaganworld.com</span></span>
-        <img src="{{ '/assets/images/slavicpaganworld-home.jpg' | relative_url }}" alt="The Slavic Pagan World homepage, featuring the Slavic Pagan Calendar 2027" loading="lazy" width="1280" height="600">
-        <span class="browser-cta">visit the website ▸</span>
+        <img src="{{ '/assets/images/slavicpaganworld-home.jpg' | relative_url }}" alt="The Slavic Pagan World homepage with the Slavic Pagan Calendar 2027" width="1280" height="600" loading="lazy">
       </a>
     </div>
   </div>
+</section>
 
-  <!-- PART 2: AUTOMATION & GROWTH -->
-  <div class="part" id="growth">
-    <header class="part-heading">
-      <span class="part-num">02</span>
-      <div>
-        <h3>Automation &amp; growth</h3>
-        <p class="part-sub">ad operations, tracking &amp; SEO</p>
-      </div>
-    </header>
-
-    <div class="brand-intro growth-intro">
-      <div class="brand-text">
-        <h3>Making things run smoother, and grow</h3>
-        <p>Behind every good product there is a lot of plumbing. I enjoy the “boring” part: tracking that actually works, scripts that take repetitive work off people's plates, and content that keeps bringing people in long after it's published.</p>
-      </div>
-    </div>
-
-    <div class="card-grid">
-      <article class="note-card">
-        <span class="note-icon" aria-hidden="true">🐍</span>
-        <p class="label">automation</p>
-        <h4>Click-tracker setup, scripted</h4>
-        <p>At Teads, I built a Python script that configures click-trackers automatically, turning a repetitive manual task into a quick, reliable step.</p>
-      </article>
-
-      <article class="note-card">
-        <span class="note-icon" aria-hidden="true">✨</span>
-        <p class="label">AI tooling</p>
-        <h4>Gemini models for troubleshooting</h4>
-        <p>I set up specialised Gemini models that help diagnose campaign and tracking issues faster, so problems get solved instead of escalated.</p>
-      </article>
-
-      <article class="note-card">
-        <span class="note-icon" aria-hidden="true">🔍</span>
-        <p class="label">tracking &amp; data</p>
-        <h4>Tracking that tells the truth</h4>
-        <p>I resolve complex tracking issues across GTM, manual JS pixels and server-to-server integrations, and measure my own platforms with GA4.</p>
-      </article>
-
-      <article class="note-card">
-        <span class="note-icon" aria-hidden="true">📈</span>
-        <p class="label">organic growth</p>
-        <h4>SEO &amp; content that compounds</h4>
-        <p>I've published 120+ weekly posts optimised for search, and grew my Pinterest to 21k monthly views, with a 10% engagement rate on my top pins.</p>
-      </article>
-    </div>
-  </div>
-
-  <!-- YouTube -->
-  <div class="make-block">
-    <div class="make-heading">
-      <h3>YouTube</h3>
-      <p class="scribble">pull up a chair, press play</p>
-    </div>
-
-    <ul class="stat-row" aria-label="YouTube channel in numbers">
-      <li class="stat"><strong>{{ site.yt_total_views }}</strong><span>views on YouTube</span></li>
-      <li class="stat stat-accent"><strong>{{ site.yt_top_video_views }}</strong><span>views on my top video</span></li>
-      <li class="stat"><strong>{{ site.yt_videos }}</strong><span>videos made</span></li>
-      <li class="stat"><strong>{{ site.yt_subscribers }}</strong><span>subscribers</span></li>
-    </ul>
-
-    {% assign featured = site.data.videos.first %}
-    <div class="yt-featured">
-      <div class="tv tv-big">
-        <div class="tv-screen" id="yt-player">
-          {% if featured.id != "" %}
-            <button type="button" class="yt-lite" data-id="{{ featured.id }}" aria-label="Play {{ featured.title | escape }}"
-                    style="background-image:url('https://i.ytimg.com/vi/{{ featured.id }}/hqdefault.jpg')">
-              <span class="yt-play" aria-hidden="true"></span>
-            </button>
-          {% else %}
-            <div class="tv-static"><span>new video<br>coming soon</span></div>
-          {% endif %}
-        </div>
-        <span class="tv-knob" aria-hidden="true"></span>
-      </div>
-      <div class="yt-featured-info">
-        <p class="label">now showing</p>
-        <h4 id="yt-title">{{ featured.title }}</h4>
-        {% if featured.note %}<p class="scribble">{{ featured.note }}</p>{% endif %}
-        <a href="{{ site.youtube_url }}" target="_blank" rel="noopener" class="pill-button">visit my channel ▸</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Pinterest -->
-  <div class="make-block">
-    <div class="make-heading">
-      <h3>Pinterest</h3>
-      <p class="scribble">my top performing pins</p>
-    </div>
-
-    <ul class="stat-row{% if site.pinterest_engagement_rate == "" %} stat-row-2{% else %} stat-row-3{% endif %}" aria-label="Pinterest in numbers">
-      <li class="stat stat-accent"><strong>{{ site.pinterest_monthly_views }}</strong><span>monthly views</span></li>
-      <li class="stat"><strong>{{ site.pinterest_ctr }}</strong><span>click-through rate on my top pins</span></li>
-      {% if site.pinterest_engagement_rate != "" %}<li class="stat"><strong>{{ site.pinterest_engagement_rate }}</strong><span>engagement rate on my top pins</span></li>{% endif %}
-    </ul>
-
-    <div class="corkboard-wrap">
-      <div class="corkboard">
-        {% for pin in site.data.pins %}
-          {% if pin.url != "" %}<a class="pin" href="{{ pin.url }}" target="_blank" rel="noopener">{% else %}<div class="pin">{% endif %}
-            <span class="pushpin" aria-hidden="true"></span>
-            {% if pin.image != "" %}
-              {% if pin.image contains "://" %}{% assign pin_src = pin.image %}{% else %}{% assign pin_src = pin.image | relative_url %}{% endif %}
-              <img src="{{ pin_src }}" width="426" height="640" alt="{{ pin.title | strip | default: 'a pin from my Pinterest' | escape }}" loading="lazy">
-              {% assign pin_caption = pin.title | strip %}
-              {% if pin_caption != "" %}<span class="pin-caption">{{ pin_caption }}</span>{% endif %}
-            {% else %}
-              <span class="pin-paper"><span>{{ pin.title }}</span></span>
-            {% endif %}
-          {% if pin.url != "" %}</a>{% else %}</div>{% endif %}
-        {% endfor %}
-      </div>
-    </div>
-
-    <a href="{{ site.pinterest_url }}" target="_blank" rel="noopener" class="pill-button">follow my boards ▸</a>
+<!-- 02 AI BUILDING & OPTIMISATION -->
+<section class="wrap projects" id="ai">
+  <p class="eyebrow">02 · AI building &amp; optimisation</p>
+  <h2 class="h2">Building with AI, and making things run smoother</h2>
+  <p class="lead">Behind every good product there is a lot of plumbing. I enjoy the “boring” part: prompts that behave, tracking that tells the truth and scripts that take repetitive work off people's plates.</p>
+  <div class="cards">
+    <article class="card card-accent card-wide">
+      <p class="eyebrow">Live beta · 2026</p>
+      <h3>Don't Fold</h3>
+      <p>An AI voice app where you practise negotiating your salary. I took it from a hackathon idea to a live beta: I designed the system prompt, the manager personas and the scoring, set up Cloudflare, MailerLite and GA4, and kept improving it from what early users told me.</p>
+      <a href="{{ site.dontfold_url }}" target="_blank" rel="noopener">Try it ▸</a>
+    </article>
+    <article class="card">
+      <p class="eyebrow">Automation</p>
+      <h3>From minutes to 30 seconds</h3>
+      <p>At Teads I wrote a Python script for a setup task that used to take several minutes. Now it takes about 30 seconds.</p>
+    </article>
+    <article class="card">
+      <p class="eyebrow">AI tooling</p>
+      <h3>Gemini for troubleshooting</h3>
+      <p>I set up specialised Gemini models that help diagnose campaign and tracking issues faster, so problems get solved instead of escalated.</p>
+    </article>
+    <article class="card">
+      <p class="eyebrow">n8n</p>
+      <h3>Pinterest keyword scraper</h3>
+      <p>An automation that collects Pinterest keyword data, so my SEO research starts from numbers instead of guesses.</p>
+    </article>
   </div>
 </section>
 
-<!-- WHAT I THINK (BLOG) SECTION: shows up once there is a post in _posts/ -->
+<!-- 03 CONTENT CREATION -->
+<section class="wrap crafts" id="content">
+  <p class="eyebrow">03 · Content creation</p>
+  <h2 class="h2">Content that has a job</h2>
+  <p class="lead">I don't make content for its own sake. Every video, pin and wiki article is there to bring people closer to something real, whether that's the website, the newsletter or the calendar they can buy.</p>
+
+  {% assign featured = site.data.videos.first %}
+  <div class="yt">
+    <div class="yt-player" id="yt-player">
+      <button type="button" class="yt-lite" data-id="{{ featured.id }}" aria-label="Play {{ featured.title | escape }}"
+              style="background-image:url('{{ '/assets/images/yt-featured.jpg' | relative_url }}')">
+        <span class="yt-play" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="yt-info">
+      <p class="eyebrow">YouTube · now showing</p>
+      <h3 class="h3" id="yt-title">{{ featured.title }}</h3>
+      <p class="soft">Slow living, crafts and Slavic myths. I film, edit and colour grade in DaVinci Resolve, A/B test thumbnails and titles, and check what works in YT Studio and GA4.</p>
+      <a class="btn" href="{{ site.youtube_url }}" target="_blank" rel="noopener">Visit my channel</a>
+    </div>
+  </div>
+
+  <ul class="stats" aria-label="YouTube in numbers">
+    <li><strong>{{ site.yt_total_views }}</strong><span>views on YouTube</span></li>
+    <li><strong>{{ site.yt_top_video_views }}</strong><span>views on my top video</span></li>
+    <li><strong>{{ site.yt_videos }}</strong><span>videos made</span></li>
+    <li><strong>{{ site.yt_subscribers }}</strong><span>subscribers</span></li>
+  </ul>
+
+  <div class="pin-head">
+    <div>
+      <p class="eyebrow">Pinterest · my top pins</p>
+      <h3 class="h3">Pins that bring people in</h3>
+      <p class="soft">I design my pins in Canva, then watch Pinterest Analytics to see which ones people actually click and save.</p>
+    </div>
+  </div>
+
+  <ul class="stats stats-sm" aria-label="Pinterest in numbers">
+    <li><strong>{{ site.pinterest_monthly_views }}</strong><span>monthly views</span></li>
+    <li><strong>{{ site.pinterest_ctr }}</strong><span>click-through rate on top pins</span></li>
+    {% if site.pinterest_engagement_rate != "" %}<li><strong>{{ site.pinterest_engagement_rate }}</strong><span>engagement rate on top pins</span></li>{% endif %}
+  </ul>
+
+  <div class="corkboard">
+    {% for pin in site.data.pins %}
+      {% if pin.image contains "://" %}{% assign pin_src = pin.image %}{% else %}{% assign pin_src = pin.image | relative_url %}{% endif %}
+      <a class="pin" href="{{ pin.url }}" target="_blank" rel="noopener">
+        <img src="{{ pin_src }}" width="426" height="640" alt="Pin: {{ pin.title | escape }}" loading="lazy">
+        <span>{{ pin.title }}</span>
+      </a>
+    {% endfor %}
+  </div>
+
+  <div class="btn-row">
+    <a class="btn" href="{{ site.pinterest_url }}" target="_blank" rel="noopener">Follow my boards</a>
+  </div>
+</section>
+
+<!-- WHAT I THINK: shows up once there is a post in _posts/ -->
 {% if site.posts.size > 0 %}
-<section id="what-i-think">
-  <h2 class="section-title wobble">WHAT I THINK</h2>
-  <div class="blog-container">
+<section class="wrap thoughts" id="what-i-think">
+  <p class="eyebrow">Notes</p>
+  <h2 class="h2">What I think</h2>
+  <div class="post-list">
     {% for post in site.posts %}
-      <article class="blog-entry">
-        <span class="blog-category">{{ post.categories.first | default: "musings" | upcase }}</span>
+      <article class="post-item">
         <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
         <p>{{ post.excerpt | strip_html | truncatewords: 25 }}</p>
         <small>{{ post.date | date: "%B %d, %Y" }}</small>
@@ -226,46 +165,40 @@ title: Home
 </section>
 {% endif %}
 
-<!-- CV SECTION -->
-<section id="cv">
-  <h2 class="section-title wobble">CV</h2>
-  <div class="cv-container">
-
-    <ol class="cv-list">
-      <li class="cv-item">
-        <p class="label">now</p>
-        <h3>Ad Operations Specialist | Teads</h3>
-        <p>I manage, troubleshoot and analyse open-web campaign performance. My work involves resolving complex tracking issues through GTM, manual JS pixels, and S2S integrations. To drive efficiency, I build custom automation tools, including a Python-based script for click-tracker configuration and specialised Gemini models for troubleshooting.</p>
-      </li>
-
-      <li class="cv-item">
-        <p class="label">ongoing</p>
-        <h3>Founder | Slavic Pagan World</h3>
-        <p>I built and run my own brand end to end: product (the Slavic Pagan Calendar 2027), website and wiki, newsletter, Etsy shop, a YouTube channel with 27k+ views, and Pinterest.</p>
-      </li>
-
-      <li class="cv-item">
-        <p class="label">experience</p>
-        <h3>SEO &amp; Content Strategy</h3>
-        <p>I have developed optimised content for various digital landscapes, focusing on increasing search visibility and creating engaging narratives that drive traffic. I have published over 120 weekly posts to promote services and managed large-scale visual content creation.</p>
-      </li>
-
-      <li class="cv-item">
-        <p class="label">experience</p>
-        <h3>Creative Projects &amp; Web Systems</h3>
-        <p>I build and manage digital platforms, handling everything from HTML/CSS design to tracking performance with GA4. On Pinterest, I grew my account to 21k monthly views.</p>
-      </li>
-    </ol>
-
-    <aside class="cv-side">
-      <h4>toolbox</h4>
-      <ul class="tag-list">
-        <li>GTM</li><li>JS pixels</li><li>S2S tracking</li><li>GA4</li><li>Python</li><li>Gemini</li>
-        <li>SEO</li><li>HTML/CSS</li><li>Jekyll</li><li>YouTube</li><li>Pinterest</li><li>video editing</li>
-        <li>brand identity</li><li>newsletters</li><li>Etsy</li>
-      </ul>
-      <a href="https://www.linkedin.com/in/iza-vene-7858b221a/" target="_blank" rel="noopener" class="pill-button">full CV on LinkedIn ▸</a>
+<!-- 04 CV -->
+<section class="cv" id="cv">
+  <div class="wrap cv-inner">
+    <div class="cv-main">
+      <p class="eyebrow">04 · CV</p>
+      <h2 class="h2">Work and study</h2>
+      <ol class="timeline">
+        <li>
+          <p class="when">Nov 2025 to now</p>
+          <h3>Ad Operations Specialist, Teads</h3>
+          <p>I dig into the root cause of campaign issues for account managers across EMEA, analyse data in SQL and BigQuery, and automate whatever I can.</p>
+        </li>
+        <li>
+          <p class="when">2025 to now</p>
+          <h3>Founder, Slavic Pagan World</h3>
+          <p>The calendar, the website, the newsletter, the Etsy shop, YouTube and Pinterest. I built and run all of it.</p>
+        </li>
+        <li>
+          <p class="when">Oct 2020 to Oct 2025</p>
+          <h3>B.A. Philosophy and Art History</h3>
+          <p>Faculty of Arts, University of Ljubljana</p>
+        </li>
+      </ol>
+    </div>
+    <aside class="toolbox">
+      <h3 class="hand">toolbox</h3>
+      <dl>
+        <div><dt>AI</dt><dd>Prompt design, Claude, Claude Code, Codex, Gemini</dd></div>
+        <div><dt>Product and delivery</dt><dd>Figma, Claude Design, prototyping, specs, user feedback</dd></div>
+        <div><dt>Data and automation</dt><dd>SQL, BigQuery, Python, n8n, GA4, GTM, Excel</dd></div>
+        <div><dt>Content</dt><dd>Canva, DaVinci Resolve, CapCut, YouTube, Pinterest, MailerLite</dd></div>
+        <div><dt>Web</dt><dd>HTML, CSS, WordPress, Cloudflare</dd></div>
+      </dl>
+      <a class="btn" href="{{ site.linkedin_url }}" target="_blank" rel="noopener">Full CV on LinkedIn</a>
     </aside>
-
   </div>
 </section>
