@@ -30,6 +30,11 @@ pinterest_monthly_views: "32k"     # from the profile page
 pinterest_ctr: "6.7%"              # pin clicks / impressions
 pinterest_engagement_rate: "10%"   # (clicks + saves + outbound + reactions) / impressions
 
+# PostHog analytics (_includes/posthog.html). The project key (phc_...) is public by design.
+# Empty key = PostHog off. EU cloud; for a US project use https://us.i.posthog.com
+posthog_key: "phc_t32HQ5Cos4qtNxGVpCHu3aWPrLy4ZGKeqWfK39KdsQNP"
+posthog_host: "https://eu.i.posthog.com"
+
 include:
   - _headers
 

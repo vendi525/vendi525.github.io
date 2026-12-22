@@ -1,0 +1,47 @@
+{%- comment -%}
+  PostHog, cookieless: stores nothing in the browser, so no cookie banner is needed.
+  Needs "Enable cookieless tracking" ON in PostHog (Settings > Project > Web analytics),
+  otherwise PostHog throws the events away. Off while posthog_key in _config.yml is empty.
+  Runs only on the live domain, not on previews or local builds.
+{%- endcomment -%}
+{%- if site.posthog_key and site.posthog_key != "" %}
+<script>
+if (/(^|\.)izavene\.com$/.test(location.hostname)) {
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],o="init capture register unregister opt_in_capturing opt_out_capturing set_config debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  (function () {
+    // Drop everything after "?" or "#" in web addresses except utm_ tags,
+    // so personal codes and search words never reach PostHog.
+    function clean(value) {
+      if (typeof value !== "string" || !/^https?:\/\//i.test(value)) return value;
+      try {
+        var url = new URL(value), keep = new URLSearchParams();
+        url.searchParams.forEach(function (v, k) { if (/^utm_/.test(k)) keep.append(k, v); });
+        url.search = keep.toString();
+        url.hash = "";
+        return url.href;
+      } catch (e) { return value.split(/[?#]/)[0]; }
+    }
+    function cleanAll(props) {
+      Object.keys(props || {}).forEach(function (key) { props[key] = clean(props[key]); });
+    }
+    posthog.init({{ site.posthog_key | jsonify }}, {
+      api_host: {{ site.posthog_host | jsonify }},
+      defaults: "2026-08-30",
+      cookieless_mode: "always",
+      person_profiles: "never",
+      autocapture: false,
+      disable_session_recording: true,
+      disable_surveys: true,
+      advanced_disable_flags: true,
+      before_send: function (event) {
+        if (!event) return event;
+        cleanAll(event.properties);
+        cleanAll(event.$set);
+        cleanAll(event.$set_once);
+        return event;
+      }
+    });
+  })();
+}
+</script>
+{%- endif %}
