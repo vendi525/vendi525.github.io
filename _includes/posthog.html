@@ -59,6 +59,8 @@ if (/(^|\.)izavene\.com$/.test(location.hostname)) {
       advanced_disable_flags: true,
       before_send: function (event) {
         if (!event) return event;
+        // The page's language, so every number in PostHog can be split by it.
+        if (event.properties && !event.properties.lang) event.properties.lang = document.documentElement.lang || "en";
         cleanAll(event.properties, 0);
         cleanAll(event.$set, 0);
         cleanAll(event.$set_once, 0);
