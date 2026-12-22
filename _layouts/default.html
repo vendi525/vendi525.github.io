@@ -91,7 +91,7 @@
     </footer>
 
     {%- if site.posthog_key and site.posthog_key != "" %}
-    <script src="{{ '/assets/js/track.js' | relative_url }}" defer></script>
+    <script src="{{ '/assets/js/track.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
     {%- endif %}
     <script src="{{ '/assets/js/whimsy.js' | relative_url }}" defer></script>
 </body>
