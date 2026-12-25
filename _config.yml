@@ -33,7 +33,10 @@ pinterest_engagement_rate: "10%"   # (clicks + saves + outbound + reactions) / i
 # PostHog analytics (_includes/posthog.html). The project key (phc_...) is public by design.
 # Empty key = PostHog off. EU cloud; for a US project use https://us.i.posthog.com
 posthog_key: "phc_t32HQ5Cos4qtNxGVpCHu3aWPrLy4ZGKeqWfK39KdsQNP"
-posthog_host: "https://eu.i.posthog.com"
+# posthog_host is PostHog's managed reverse proxy (CNAME e -> PostHog, DNS only, in Cloudflare).
+# To go straight to PostHog again, set it back to https://eu.i.posthog.com
+posthog_host: "https://e.izavene.com"
+posthog_ui_host: "https://eu.posthog.com"
 
 include:
   - _headers

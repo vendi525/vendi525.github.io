@@ -48,6 +48,7 @@ if (/(^|\.)izavene\.com$/.test(location.hostname)) {
     }
     posthog.init({{ site.posthog_key | jsonify }}, {
       api_host: {{ site.posthog_host | jsonify }},
+      ui_host: {{ site.posthog_ui_host | jsonify }},
       defaults: "2026-08-30",
       cookieless_mode: "always",
       person_profiles: "never",
