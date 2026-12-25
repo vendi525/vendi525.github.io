@@ -46,6 +46,16 @@ if (/(^|\.)izavene\.com$/.test(location.hostname)) {
       });
       return props;
     }
+    // Iza's own browsers: opening any page with ?internal=on marks this browser, ?internal=off
+    // unmarks it. Marked visits carry internal_user, which PostHog's internal-user filter hides.
+    // Nothing is stored for anyone who hasn't opened that link.
+    var internal = false;
+    try {
+      var mark = new URLSearchParams(location.search).get("internal");
+      if (mark === "on") { internal = true; localStorage.setItem("internal_user", "1"); }
+      if (mark === "off") localStorage.removeItem("internal_user");
+      internal = internal || localStorage.getItem("internal_user") === "1";
+    } catch (e) {}
     posthog.init({{ site.posthog_key | jsonify }}, {
       api_host: {{ site.posthog_host | jsonify }},
       ui_host: {{ site.posthog_ui_host | jsonify }},
@@ -62,6 +72,7 @@ if (/(^|\.)izavene\.com$/.test(location.hostname)) {
         if (!event) return event;
         // The page's language, so every number in PostHog can be split by it.
         if (event.properties && !event.properties.lang) event.properties.lang = document.documentElement.lang || "en";
+        if (internal && event.properties) event.properties.internal_user = true;
         cleanAll(event.properties, 0);
         cleanAll(event.$set, 0);
         cleanAll(event.$set_once, 0);
